@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <section class="hero">
+    <p class="tag">Tugas Akhir • Elektronika Daya</p>
+    <h1>{{ .Site.Title }}</h1>
+    <p>Dokumentasi modifikasi boost converter dengan variasi nilai induktansi dan frekuensi switching.</p>
+  </section>
+  <section class="grid">
+    {{ range where .Site.RegularPages "Section" "projects" }}
+      <article class="card">
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        <p>{{ .Params.summary }}</p>
+        <p class="meta">{{ .Params.inductance_range }} • {{ .Params.fsw_range }}</p>
+      </article>
+    {{ end }}
+  </section>
+{{ end }}
