@@ -1,0 +1,16 @@
+{{ define "main" }}
+  <article class="case">
+    <h1>{{ .Title }}</h1>
+    <p class="lead">{{ .Params.summary }}</p>
+    <div class="specs">
+      <div><span>Tegangan</span><strong>{{ .Params.vin_vout }}</strong></div>
+      <div><span>Induktansi</span><strong>{{ .Params.inductance_range }}</strong></div>
+      <div><span>Frekuensi</span><strong>{{ .Params.fsw_range }}</strong></div>
+      <div><span>Kontrol</span><strong>{{ .Params.controller }}</strong></div>
+    </div>
+    <div class="body">
+      {{ .Content }}
+    </div>
+    <p class="artifact"><a href="{{ "data/test-results.csv" | relURL }}">Unduh Data Mentah (CSV)</a></p>
+  </article>
+{{ end }}
