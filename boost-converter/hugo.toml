@@ -1,1 +1,9 @@
+baseURL = "https://estu-bekti.github.io/boost-portfolio/"
+languageCode = "id"
+title = "Portofolio Boost Converter — Tugas Akhir"
+
+[params]
+  author = "Mahasiswa Teknologi Rekayasa Elektro"
+  github_repo = "https://github.com/Estu-bekti/boost-converter-variable-l-fsw"
+  youtube_embed = ""
 
