@@ -1,9 +1,9 @@
-baseURL = "https://github.com/Estu-bekti/estu-bekti.github.io/tree/main/boost-converter"
+baseURL = "https://estu-bekti.github.io/boost-converter"
 languageCode = "id"
 title = "Portofolio Boost Converter — Tugas Akhir"
 
 [params]
   author = "Mahasiswa Teknologi Rekayasa Elektro"
-  github_repo = "https://github.com/Estu-bekti/estu-bekti.github.io/tree/main/boost-converter"
+  github_repo = "https://github.com/Estu-bekti/estu-bekti.github.io"
   youtube_embed = ""
 
